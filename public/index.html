@@ -160,6 +160,19 @@
   /* ---------- SECTION SHARED ---------- */
   section{ padding:78px 0; border-top:1px solid var(--line); }
   .section-head{ max-width:640px; }
+  .home-blog{ margin-top:80px; }
+  .blog-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:34px; }
+  .blog-card{ position:relative; background:#fff; border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s ease, box-shadow .2s ease; }
+  .blog-card:hover{ transform:translateY(-3px); box-shadow:0 16px 32px -18px rgba(10,91,181,.45); }
+  .blog-card img{ width:100%; height:180px; object-fit:cover; object-position:50% 30%; display:block; }
+  .blog-card .bc-body{ padding:20px 22px 24px; display:flex; flex-direction:column; gap:9px; flex:1; }
+  .blog-card .bc-meta{ font-size:.8rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#0A5BB5; }
+  .blog-card h3{ font-size:1.2rem; line-height:1.3; margin:0; }
+  .blog-card h3 a{ color:var(--ink); text-decoration:none; }
+  .blog-card h3 a::after{ content:""; position:absolute; inset:0; }
+  .blog-card p{ margin:0; font-size:1.02rem; line-height:1.55; }
+  .blog-card .bc-read{ margin-top:auto; font-weight:700; color:#0A5BB5; }
+  .blog-more{ text-align:center; margin-top:34px; }
   .faq-section{ margin-top:80px; padding-top:80px; }
   .section-head h2{ font-size:clamp(1.6rem, 2.6vw, 2.1rem); margin-top:12px; }
   .section-head p{ color:var(--ink-dim); margin-top:14px; font-size:1.2rem; }
@@ -319,6 +332,8 @@
     .splash-lead{margin-bottom:26px;}
     .splash-btn{display:block; width:100%; min-width:0;}
     .trust-grid{ grid-template-columns:1fr; }
+    .home-blog{ margin-top:56px; }
+    .blog-grid{ grid-template-columns:1fr; }
     .faq-section{ margin-top:56px; padding-top:56px; }
     .steps-corner{display:none;}
     .steps-corner .steps-btn{display:none;}
@@ -620,6 +635,43 @@
       </ul>
       <p class="crisis-more"><a href="crisis-support.html">See all crisis support options →</a></p>
     </div>
+  </section>
+
+  <section class="wrap home-blog" id="blog" aria-labelledby="blog-title">
+    <div class="section-head">
+      <p class="eyebrow">From the blog</p>
+      <h2 id="blog-title">Plain-English guides to therapy</h2>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card">
+        <img src="images/types-of-therapy-explained.webp" alt="" loading="lazy">
+        <div class="bc-body">
+          <span class="bc-meta">Choosing therapy</span>
+          <h3><a href="blog-types-of-therapy-explained.html">Types of Therapy Explained: A Plain-English Guide to Your Options</a></h3>
+          <p>CBT, psychodynamic, EMDR, ACT, counselling and more: how the main types of therapy differ and who each one might suit.</p>
+          <span class="bc-read">Read article →</span>
+        </div>
+      </article>
+      <article class="blog-card">
+        <img src="images/what-to-expect-from-therapy.webp" alt="" loading="lazy">
+        <div class="bc-body">
+          <span class="bc-meta">Starting therapy</span>
+          <h3><a href="blog-what-to-expect-from-therapy.html">What to Expect From Therapy: A Calm Guide for First-Timers</a></h3>
+          <p>Nervous about starting? What happens at your first session, and how confidentiality works.</p>
+          <span class="bc-read">Read article →</span>
+        </div>
+      </article>
+      <article class="blog-card">
+        <img src="images/how-to-get-therapy-uk.webp" alt="" loading="lazy">
+        <div class="bc-body">
+          <span class="bc-meta">Getting help</span>
+          <h3><a href="blog-how-to-get-therapy-uk.html">How to Get Therapy in the UK: NHS, Private and Everything in Between</a></h3>
+          <p>Every route to therapy compared: the NHS, private therapy, insurance, work schemes and charities.</p>
+          <span class="bc-read">Read article →</span>
+        </div>
+      </article>
+    </div>
+    <div class="blog-more"><a class="btn-primary" href="blog.html">See all articles →</a></div>
   </section>
 
   <section class="wrap faq-section">
